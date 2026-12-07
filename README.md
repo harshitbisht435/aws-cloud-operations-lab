@@ -152,7 +152,7 @@ L --> M[Email Subscriber]
 | CloudWatch CPU and network metrics | Dashboard configured |
 | CloudWatch Logs | Nginx log delivery verified |
 | CloudWatch dashboard | Created with four widgets |
-| CPU alarm | Created; alarm triggering not yet tested |
+| CPU alarm | Configured; currently in ok state |
 | SNS subscription | Email subscription confirmed |
 | SNS delivery | End-to-end notification not yet verified |
 
