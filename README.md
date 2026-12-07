@@ -152,18 +152,14 @@ L --> M[Email Subscriber]
 | CloudWatch CPU and network metrics | Dashboard configured |
 | CloudWatch Logs | Nginx log delivery verified |
 | CloudWatch dashboard | Created with four widgets |
-| CPU alarm | Configured; currently in ok state |
+| CPU alarm | Tested successfully; threshold restored to 70%; state returned to OK |
 | SNS subscription | Email subscription confirmed |
-| SNS delivery | End-to-end notification not yet verified |
+| SNS delivery | Test email and CPU alarm notification successfully received |
 
 ## Known Limitations and Future Improvements
 
-- Test the CPU alarm and verify its notification workflow.
-- Verify actual SNS email delivery.
-- Check CloudTrail Event History for management events.
-- Add screenshots as implementation evidence.
 - Improve automation with tested Bash scripts.
-- Complete final AWS cost review and resource cleanup.
+- Complete the final AWS cost review and resource cleanup.
 
 ## Project Goals
 
