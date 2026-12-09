@@ -126,7 +126,7 @@ L --> M[Email Subscriber]
 - Monitored EC2 CPU and network metrics.
 - Created a CloudWatch dashboard.
 - Configured a high CPU alarm.
-- - Created an SNS topic, confirmed its email subscription, and successfully received both test and CPU alarm notification emails.
+- Created an SNS topic, confirmed its email subscription, and successfully received both test and CPU alarm notification emails.
 
 ### Centralized Logging
 - Configured Nginx access and error log collection.
